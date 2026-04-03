@@ -1,0 +1,16 @@
+# 标准库（无需安装）
+# math, random, datetime, json, os, pathlib - Python 内置
+
+# 可视化
+matplotlib>=3.5.0
+
+# YAML 配置
+pyyaml>=6.0
+
+# 测试
+pytest>=7.0.0
+pytest-cov>=3.0.0
+
+# 代码规范（可选）
+# pylint>=2.14.0
+# flake8>=5.0.0

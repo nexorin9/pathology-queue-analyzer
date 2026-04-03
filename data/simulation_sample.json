@@ -1,0 +1,64 @@
+{
+  "config": {
+    "simulation_days": 7,
+    "specimens_per_day": 50,
+    "arrival_rate": 2.0,
+    "random_seed": 42
+  },
+  "specimens": [
+    {
+      "specimen_id": "SP202604010001",
+      "collection_time": "2026-04-01T08:30:00",
+      "department": "内科",
+      "report_time": "2026-04-01T16:45:00",
+      "duration_minutes": 495.0,
+      "events": [
+        {"node_id": "C001", "node_name": "采集", "timestamp": "2026-04-01T08:30:00", "event_type": "arrival"},
+        {"node_id": "C001", "node_name": "采集", "timestamp": "2026-04-01T08:35:00", "event_type": "departure"},
+        {"node_id": "C002", "node_name": "运输", "timestamp": "2026-04-01T08:35:00", "event_type": "arrival"},
+        {"node_id": "C002", "node_name": "运输", "timestamp": "2026-04-01T08:50:00", "event_type": "departure"},
+        {"node_id": "C003", "node_name": "固定", "timestamp": "2026-04-01T08:50:00", "event_type": "arrival"},
+        {"node_id": "C003", "node_name": "固定", "timestamp": "2026-04-01T16:50:00", "event_type": "departure"},
+        {"node_id": "C004", "node_name": "脱水", "timestamp": "2026-04-01T16:50:00", "event_type": "arrival"},
+        {"node_id": "C004", "node_name": "脱水", "timestamp": "2026-04-01T22:55:00", "event_type": "departure"},
+        {"node_id": "C005", "node_name": "包埋", "timestamp": "2026-04-01T22:55:00", "event_type": "arrival"},
+        {"node_id": "C005", "node_name": "包埋", "timestamp": "2026-04-01T23:25:00", "event_type": "departure"},
+        {"node_id": "C006", "node_name": "切片", "timestamp": "2026-04-01T23:25:00", "event_type": "arrival"},
+        {"node_id": "C006", "node_name": "切片", "timestamp": "2026-04-01T23:55:00", "event_type": "departure"},
+        {"node_id": "C007", "node_name": "染色", "timestamp": "2026-04-01T23:55:00", "event_type": "arrival"},
+        {"node_id": "C007", "node_name": "染色", "timestamp": "2026-04-02T00:55:00", "event_type": "departure"},
+        {"node_id": "C008", "node_name": "阅片", "timestamp": "2026-04-02T08:00:00", "event_type": "arrival"},
+        {"node_id": "C008", "node_name": "阅片", "timestamp": "2026-04-02T10:30:00", "event_type": "departure"},
+        {"node_id": "C009", "node_name": "报告", "timestamp": "2026-04-02T10:30:00", "event_type": "arrival"},
+        {"node_id": "C009", "node_name": "报告", "timestamp": "2026-04-02T11:00:00", "event_type": "departure"}
+      ]
+    },
+    {
+      "specimen_id": "SP202604010002",
+      "collection_time": "2026-04-01T09:00:00",
+      "department": "外科",
+      "report_time": "2026-04-01T18:20:00",
+      "duration_minutes": 560.0,
+      "events": [
+        {"node_id": "C001", "node_name": "采集", "timestamp": "2026-04-01T09:00:00", "event_type": "arrival"},
+        {"node_id": "C001", "node_name": "采集", "timestamp": "2026-04-01T09:08:00", "event_type": "departure"},
+        {"node_id": "C002", "node_name": "运输", "timestamp": "2026-04-01T09:08:00", "event_type": "arrival"},
+        {"node_id": "C002", "node_name": "运输", "timestamp": "2026-04-01T09:25:00", "event_type": "departure"},
+        {"node_id": "C003", "node_name": "固定", "timestamp": "2026-04-01T09:25:00", "event_type": "arrival"},
+        {"node_id": "C003", "node_name": "固定", "timestamp": "2026-04-01T17:25:00", "event_type": "departure"},
+        {"node_id": "C004", "node_name": "脱水", "timestamp": "2026-04-01T17:25:00", "event_type": "arrival"},
+        {"node_id": "C004", "node_name": "脱水", "timestamp": "2026-04-01T23:30:00", "event_type": "departure"},
+        {"node_id": "C005", "node_name": "包埋", "timestamp": "2026-04-01T23:30:00", "event_type": "arrival"},
+        {"node_id": "C005", "node_name": "包埋", "timestamp": "2026-04-02T00:00:00", "event_type": "departure"},
+        {"node_id": "C006", "node_name": "切片", "timestamp": "2026-04-02T00:00:00", "event_type": "arrival"},
+        {"node_id": "C006", "node_name": "切片", "timestamp": "2026-04-02T00:35:00", "event_type": "departure"},
+        {"node_id": "C007", "node_name": "染色", "timestamp": "2026-04-02T00:35:00", "event_type": "arrival"},
+        {"node_id": "C007", "node_name": "染色", "timestamp": "2026-04-02T01:35:00", "event_type": "departure"},
+        {"node_id": "C008", "node_name": "阅片", "timestamp": "2026-04-02T08:00:00", "event_type": "arrival"},
+        {"node_id": "C008", "node_name": "阅片", "timestamp": "2026-04-02T12:05:00", "event_type": "departure"},
+        {"node_id": "C009", "node_name": "报告", "timestamp": "2026-04-02T12:05:00", "event_type": "arrival"},
+        {"node_id": "C009", "node_name": "报告", "timestamp": "2026-04-02T12:35:00", "event_type": "departure"}
+      ]
+    }
+  ]
+}
